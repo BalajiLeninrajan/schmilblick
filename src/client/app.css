@@ -231,6 +231,7 @@
 /* label over hint, instead of side by side */
 .sb-seg-stack > * {
   flex-direction: column;
+  flex-wrap: nowrap;
   align-items: flex-start;
   justify-content: center;
   gap: 2px;
@@ -387,7 +388,7 @@
 
 .sb-seat.is-active .sb-seat-body {
   translate: -2px -2px;
-  box-shadow: var(--hard-offset) var(--hard-offset) 0 color-mix(in srgb, var(--accent) 50%, var(--surface-0));
+  box-shadow: var(--hard-offset) var(--hard-offset) 0 color-mix(in srgb, var(--accent) 50%, var(--surface-0)), var(--neu-plate-cast);
 }
 
 .sb-seat.is-active .avatar {
